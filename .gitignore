@@ -1,0 +1,4 @@
+solutions/
+.venv*/
+__pycache__/
+x_*.json
